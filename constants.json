@@ -1,0 +1,17 @@
+{
+  "problem": 368,
+  "cutoff_X": "10^{14}",
+  "smooth_bound": 200,
+  "next_prime_above_bound": 211,
+  "psi_1e14_plus_1_200": "4,331,437,068",
+  "tot100_1e14": "13,339",
+  "tot200_1e14": "301,561",
+  "xor_digest_1e14": "4f43a6ef77e9bda1",
+  "sum_digest_1e14": "d94521b722b38f15",
+  "global_min_n": "421,138,799,639",
+  "global_min_F": 43,
+  "global_min_ratio": "0.060019738586",
+  "baseline_tot100_1e10": "12,149",
+  "baseline_tot200_1e10": "155,021",
+  "script_sha256": "f684cdfe2b80a8d747bf841dad4a003a6257e18fb92a1c36b39d5c23a5145270"
+}

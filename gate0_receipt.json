@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify.py",
+  "script_sha256": "f684cdfe2b80a8d747bf841dad4a003a6257e18fb92a1c36b39d5c23a5145270",
+  "status": "pass",
+  "stdout_bytes": 336,
+  "stdout_sha256": "53bb4ce2e16d26af3e8ce9a31f3338a6abc821f1632b48aa5e9f7cb8f5a76baa",
+  "stdout_tail": "VERIFIED Erdos #368 up to X = 100,000,000,000,000\n  Psi(10^14+1, 200) = 4,331,437,068\n  Pairs with F(n) <= 100: 13,339; F(n) <= 200: 301,561\n  Unconditional global min on [100, 10^14]: n = 421,138,799,639, F = 43, ratio = 0.060019738586\n  Completeness bound outside 200-smooth pairs: 211/(14 ln 10)^2 = 0.203046 > 0.060020\nRESULT: PASS\n",
+  "stdout_truncated": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.536
+}
